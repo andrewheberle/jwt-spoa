@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.1](https://github.com/andrewheberle/jwt-spoa/compare/v0.4.0...v0.4.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([#71](https://github.com/andrewheberle/jwt-spoa/issues/71)) ([a86574e](https://github.com/andrewheberle/jwt-spoa/commit/a86574e6996f155c6f68eeec4306ea8cdf066377))
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 599c3cd ([#69](https://github.com/andrewheberle/jwt-spoa/issues/69)) ([8660563](https://github.com/andrewheberle/jwt-spoa/commit/8660563ba1a2b2093e60fcc7b5ce370fcb50b5bd))
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 8658e9e ([#65](https://github.com/andrewheberle/jwt-spoa/issues/65)) ([077ded5](https://github.com/andrewheberle/jwt-spoa/commit/077ded5c70c7a52f62b7e6f496fd3512352426c1))
+* **deps:** update module github.com/negasus/haproxy-spoe-go to v1.0.9 ([#68](https://github.com/andrewheberle/jwt-spoa/issues/68)) ([8d7cee8](https://github.com/andrewheberle/jwt-spoa/commit/8d7cee83b8f28d15868a8bf822866a373ad14883))
+
 ## [0.4.0](https://github.com/andrewheberle/jwt-spoa/compare/v0.3.1...v0.4.0) (2026-11-02)
 
 
